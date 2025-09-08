@@ -24,7 +24,7 @@ services: # xizmatlar ro'yxati
     build: .  # joriy papkada joylashgan Dockerfile orqali build qilinadi
     container_name: nest_app
     ports:
-      - "3000:3000"  # tashqi port: ichki port
+      - "4000:4000"  # tashqi port: ichki port
     depends_on:
       - postgres  # bu xizmatlar ishga tushmaguncha kutadi
       - redis
